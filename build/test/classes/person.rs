@@ -1,0 +1,3 @@
+KlinikApp
+Patient
+Person
